@@ -1,4 +1,4 @@
 jdk:
-  - openjdk11
+  - openjdk21
 install:
   - ./mvnw install -DskipTests
